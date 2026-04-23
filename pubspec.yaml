@@ -1,0 +1,34 @@
+name: sem_antena
+description: "SemAntena - Rádio no carro via Bluetooth, sem antena e sem anúncios"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  just_audio: ^0.10.5
+  audio_service: ^0.18.15
+  shared_preferences: ^2.3.3
+  rxdart: ^0.28.0
+  audio_session: ^0.2.3
+  http: ^1.6.0
+  home_widget: ^0.7.0
+  share_plus: ^10.0.0
+  geolocator: ^13.0.0
+  geocoding: ^3.0.0
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
